@@ -1,0 +1,5 @@
+{
+  "name": "ExamGenius AI",
+  "description": "Upload any book or document and instantly generate a comprehensive 80-question MCQ exam to test your knowledge.",
+  "requestFramePermissions": []
+}
